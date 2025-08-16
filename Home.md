@@ -8,7 +8,7 @@ Zephyr Docker image uses the `major.minor.revision` version format:
 * `minor` is incremented for every Zephyr release.
 * `revision` is incremented for every new Docker image release.
 
-Each `major.minor` version, also called "compatibility level" is associated with a specific Zephyr release and hence a Zephyr release branch (`vX.Y-branch`).
+Each `major.minor` version, also called "compatibility level", is associated with a specific Zephyr release and hence a Zephyr release branch (`vX.Y-branch`).
 
 For example, the Zephyr Docker image version `0.28.x` is associated with Zephyr 4.2 release and the Zephyr `v4.2-branch` tracks the CI image `v0.28.x`.
 
