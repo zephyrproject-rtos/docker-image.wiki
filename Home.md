@@ -12,6 +12,10 @@ Each `major.minor` version is associated with a specific Zephyr release and henc
 
 For example, the Zephyr Docker image version `0.28.x` is associated with Zephyr 4.2 release and the Zephyr `v4.2-branch` tracks the CI image `v0.28.x`.
 
+When a new Zephyr version is released, the Zephyr Docker image release branch for the last `major.minor` release is created, and any updates for the corresponding Zephyr version are released from that release branch.
+
+For example, at the time of Zephyr 4.2 release, a new Zephyr Docker image release branch, `v0.28-branch`, is created and any future Docker image updates for Zephyr 4.2 must be merged to and released from the `v0.28-branch`.
+
 ### Compatibility Levels
 
 |Image Version|Zephyr Version|
