@@ -21,5 +21,5 @@ For example, at the time of Zephyr 4.2 release, a new Zephyr Docker image releas
 |Image Version|Zephyr Version|
 |:-:|:-:|
 |0.26|3.7|
-|0.28|4.2|
-|0.29|main|
+|0.28|4.2-4.3|
+|0.29|main/4.4|
